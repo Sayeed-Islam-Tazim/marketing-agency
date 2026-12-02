@@ -22,7 +22,7 @@ export default function Services() {
         {services.map(({ icon: Icon, ...service }) => (
           <div
             key={service.number}
-            className="group rounded-3xl border border-slate-200/80 bg-white p-7 transition duration-300 hover:-translate-y-1 hover:border-green-200 hover:shadow-xl hover:shadow-blue-900/5 sm:p-8"
+            className="group rounded-3xl border border-slate-200/80 bg-white p-7 transition duration-300 hover:-translate-y-1 hover:border-green-200 hover:shadow-xl hover:shadow-green-900/5 sm:p-8"
           >
             <div className="flex items-center justify-between">
               <div className="rounded-2xl bg-green-50 p-3.5 text-green-800 transition group-hover:bg-green-800 group-hover:text-white">

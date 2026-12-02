@@ -1,11 +1,8 @@
 "use client";
 
-import {
-  Mail,
-  Globe,
-  ArrowUpRight,
-} from "lucide-react";
+import { Mail, Globe, ArrowUpRight } from "lucide-react";
 import { navigation, socialLinks } from "@/data/website";
+import Image from "next/image";
 
 export default function Footer() {
   return (
@@ -14,9 +11,12 @@ export default function Footer() {
         <div className="grid gap-12 md:grid-cols-[1.4fr_0.7fr_0.9fr]">
           <div>
             <a href="#home" className="inline-flex items-center gap-3">
-              <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-green-800 font-bold">
-                ST
-              </div>
+              <Image
+                src="/sayeedul-islam-talukder-logo.png"
+                alt="Logo"
+                width={40}
+                height={40}
+              />
               <div>
                 <p className="font-bold tracking-wide">
                   SAYEEDUL ISLAM TALUKDER
@@ -40,7 +40,7 @@ export default function Footer() {
                   target="_blank"
                   rel="noreferrer"
                   aria-label={label}
-                  className="rounded-full border border-slate-700 p-3 text-slate-300 transition hover:border-blue-500 hover:bg-green-800 hover:text-white"
+                  className="rounded-full border border-slate-700 p-3 text-slate-300 transition hover:border-green-500 hover:bg-green-800 hover:text-white"
                 >
                   <Icon size={17} />
                 </a>
@@ -83,7 +83,7 @@ export default function Footer() {
 
               <a
                 href="#contact"
-                className="inline-flex items-center gap-2 text-sm font-semibold text-green-400 hover:text-blue-300"
+                className="inline-flex items-center gap-2 text-sm font-semibold text-green-400 hover:text-green-300"
               >
                 Start a conversation <ArrowUpRight size={16} />
               </a>

@@ -12,10 +12,12 @@ export default function Header() {
     <header className="fixed inset-x-0 top-0 z-50 border-b border-slate-100 bg-white/90 backdrop-blur-xl">
       <div className="mx-auto flex h-19 max-w-7xl items-center justify-between px-5 sm:px-8 lg:px-10">
         <a href="#home" className="flex items-center gap-2.5">
-          {/* <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-green-800 text-lg font-bold text-white">
-            SIT
-          </div> */}
-    <Image src="/sayeedul-islam-talukder-logo.png" alt="Logo" width={40} height={40} />
+          <Image
+            src="/sayeedul-islam-talukder-logo.png"
+            alt="Logo"
+            width={40}
+            height={40}
+          />
           <div>
             <p className="text-sm font-bold tracking-tight text-slate-900">
               SAYEEDUL ISLAM TALUKDER

@@ -65,7 +65,7 @@ export default function Projects() {
         ))}
       </div>
 
-      <p className="mt-10 rounded-xl border border-blue-100 bg-green-50/70 px-5 py-4 text-sm leading-6 text-blue-800">
+      <p className="mt-10 rounded-xl border border-green-100 bg-green-50/70 px-5 py-4 text-sm leading-6 text-green-800">
         These are illustrative project concepts. Replace them with real client
         projects and verified results before publishing.
       </p>

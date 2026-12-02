@@ -6,7 +6,7 @@ export default function About() {
   return (
     <SectionContainer id="about">
       <div className="grid items-center gap-14 lg:grid-cols-2 lg:gap-24">
-        <div className="relative rounded-[30px] bg-[#EAF1FF] p-8 sm:p-12">
+        <div className="relative rounded-[30px] bg-[#f2fff2] p-8 sm:p-12">
           <div className="flex min-h-82.5 flex-col justify-between">
             <p className="text-sm font-bold tracking-widest text-green-700">
               THE VISION

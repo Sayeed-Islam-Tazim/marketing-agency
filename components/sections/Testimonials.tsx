@@ -12,9 +12,9 @@ export default function Testimonials() {
         centered
       />
 
-      <div className="mx-auto mt-12 max-w-3xl rounded-[28px] border border-slate-200 bg-white p-8 text-center shadow-sm sm:p-12">
-        <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-green-50 text-green-800">
-          <Lightbulb size={26} />
+      <div className="group mx-auto mt-12 max-w-3xl rounded-[28px] border border-slate-200 bg-white p-8 text-center shadow-sm sm:p-12">
+        <div className=" mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-green-50 text-green-800">
+          <Lightbulb size={26} className="group-hover:fill-yellow-700/20" />
         </div>
 
         <p className="mt-6 text-xl font-semibold leading-9 text-slate-800 sm:text-2xl">

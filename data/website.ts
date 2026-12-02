@@ -9,8 +9,8 @@ import {
   TrendingUp,
 } from "lucide-react";
 import { FaLinkedinIn, FaFacebook, FaInstagram } from "react-icons/fa6";
-import {  } from "react-icons/fa6";
-import {  } from "react-icons/fa6";
+import {} from "react-icons/fa6";
+import {} from "react-icons/fa6";
 
 export const navigation = [
   { label: "Home", href: "#home" },
@@ -96,7 +96,7 @@ export const projects = [
     title: "Building a stronger digital presence",
     description:
       "A strategic approach to improving brand visibility, audience engagement, and digital positioning.",
-    background: "bg-[#E9F1FF]",
+    background: "bg-[#F0FAF2]",
     accent: "bg-green-800",
   },
   {

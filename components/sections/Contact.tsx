@@ -9,7 +9,7 @@ export default function Contact() {
     >
       <div className="pointer-events-none absolute -right-32 -top-48 -z-10 h-125 w-125 rounded-full border-80 border-white/10" />
 
-      <p className="text-xs font-bold uppercase tracking-[0.2em] text-blue-100">
+      <p className="text-xs font-bold uppercase tracking-[0.2em] text-green-100">
         Let&apos;s Create Something Great
       </p>
 
@@ -17,7 +17,7 @@ export default function Contact() {
         Ready to take your business forward?
       </h2>
 
-      <p className="mx-auto mt-6 max-w-xl text-base leading-8 text-blue-100">
+      <p className="mx-auto mt-6 max-w-xl text-base leading-8 text-green-100">
         Have a project, a challenge, or an idea? Let&apos;s discuss how the
         right digital strategy can help your business grow.
       </p>
