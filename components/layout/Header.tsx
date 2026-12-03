@@ -17,6 +17,8 @@ export default function Header() {
             alt="Logo"
             width={40}
             height={40}
+            priority
+            className="h-auto w-auto max-h-12 object-contain"
           />
           <div>
             <p className="text-sm font-bold tracking-tight text-slate-900">
